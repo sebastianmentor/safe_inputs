@@ -1,0 +1,9 @@
+{
+    "makefile.launchConfigurations": [
+        {
+            "cwd": "c:\\Users\\Sebastian\\Systementor\\Nackademin_IOT25\\c_cpp\\Lektioner\\safe_inputs",
+            "binaryPath": "c:\\Users\\Sebastian\\Systementor\\Nackademin_IOT25\\c_cpp\\Lektioner\\safe_inputs\\main.exe",
+            "binaryArgs": []
+        }
+    ]
+}
